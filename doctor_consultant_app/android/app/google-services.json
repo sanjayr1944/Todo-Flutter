@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062244120891",
+    "project_id": "doc-consultant-app-gg",
+    "storage_bucket": "doc-consultant-app-gg.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062244120891:android:2a26d1b40c103507611f1e",
+        "android_client_info": {
+          "package_name": "com.example.doctor_consultant_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-DzLefYQKSWmDa4x1crLScl3Chd3FD9Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

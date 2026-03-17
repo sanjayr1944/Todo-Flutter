@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "733429471060",
+    "project_id": "tech-app-task",
+    "storage_bucket": "tech-app-task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733429471060:android:5cc7d8f4a6ae4069ba1ac1",
+        "android_client_info": {
+          "package_name": "com.example.tech_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqR_oNVA45x99M9d3lWnO93Yewd7ktaHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
